@@ -6,6 +6,7 @@ Work documentation organized by reporting year.
 
 - [Year index](years/README.md)
 - [2026 records](years/2026/README.md)
+- [2027 records](years/2027/README.md)
 
 ## Templates and prompts
 

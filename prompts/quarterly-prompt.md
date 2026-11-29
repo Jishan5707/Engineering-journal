@@ -4,12 +4,12 @@ When using this prompt, reference this file and attach or tag the monthly summar
 
 ## Task
 
-Create or update the quarterly summary for the quarter identified in the request and source files. Edit `quarterly/YYYY-Q#.md` directly. If the quarter or year cannot be determined confidently, ask before editing.
+Create or update the quarterly summary for the quarter identified in the request and source files. Edit `years/YYYY/quarterly/YYYY-Q#.md` directly. If the quarter or year cannot be determined confidently, ask before editing.
 
 ## Source review
 
-1. Read `quarterly/quarterly-template.md`, the target quarterly file if it exists, all attached monthly summaries, and the previous quarter's summary for style and continuity.
-2. Confirm the quarter's calendar months and target period: Q1 is January–March, Q2 April–June, Q3 July–September, and Q4 October–December. Check that each month is represented. If a monthly summary is missing, look for its weekly source files. Use weekly files to fill gaps or verify timing, status, counts, and details; do not assume an absent month had no work.
+1. Read `templates/quarterly-template.md`, the target quarterly file if it exists, all attached monthly summaries, and the previous quarter's summary for style and continuity.
+2. Confirm the quarter's calendar months and target period: Q1 is January–March, Q2 April–June, Q3 July–September, and Q4 October–December. Check `years/YYYY/monthly/` for each monthly summary and `years/YYYY/weekly/` for its weekly source files. If a monthly summary is missing, look for its weekly source files. Use weekly files to fill gaps or verify timing, status, counts, and details; do not assume an absent month had no work.
 3. Use current-quarter monthly summaries as the main record of outcomes and weekly files as supporting evidence. If a monthly summary and its weekly source differ on when work happened or whether it was completed, inspect the weekly record and resolve the timeline without double-counting. Attribute completion to the week in which the source says the work was completed; a later monthly summary must not move that completion into an earlier month. Treat explicit corrections in the current request as authoritative. Ask if a material conflict cannot be reconciled.
 4. Read prior-quarter documents for format, recurring themes, and the last known cumulative metrics only. Do not present prior-quarter work as a new accomplishment for this quarter.
 5. Account for weekly files that span month or quarter boundaries. Include only work attributable to the target quarter and apply any date exclusions stated by the user.

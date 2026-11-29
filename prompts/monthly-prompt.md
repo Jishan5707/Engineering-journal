@@ -8,8 +8,8 @@ Create or update the monthly summary for the month covered by the attached weekl
 
 Before editing:
 
-1. Read `monthly/monthly-template.md`, the entire target monthly file if it exists, all attached weekly files, and the closest relevant previous monthly summary. Read another previous monthly file if useful for style or continuity.
-2. Check the repository for weekly documents whose date ranges overlap the target month. Use the attached files as the source for raw work details. If an overlapping weekly file is missing from the attachments, read it if its notes are available; if the missing source prevents a reliable summary, ask the user rather than guessing.
+1. Read `templates/monthly-template.md`, the entire target monthly file if it exists, all attached weekly files, and the closest relevant previous monthly summary. Read another previous monthly file if useful for style or continuity.
+2. Check `years/YYYY/weekly/` for weekly documents whose date ranges overlap the target month and `years/YYYY/monthly/` for previous summaries. Use the attached files as the source for raw work details. If an overlapping weekly file is missing from the attachments, read it if its notes are available; if the missing source prevents a reliable summary, ask the user rather than guessing.
 3. Verify which dates fall in the target month; a weekly file may span two months. Apply date exclusions explicitly stated by the user or recorded in the source files. If a cross-month accomplishment cannot be assigned to the month and the distinction matters, ask before including or excluding it.
 4. Treat explicit corrections, date exclusions, and scope instructions in the current request as authoritative. Use weekly entries for current-month facts and previous monthly files for style and continuity only; do not imply older accomplishments happened again.
 
@@ -28,7 +28,7 @@ Before editing:
 
 ## Update and verify
 
-- Edit `monthly/YYYY-MM.md` directly for the identified month, preserving accurate existing content. If the file does not exist, create it using the monthly template and the rules above.
+- Edit `years/YYYY/monthly/YYYY-MM.md` directly for the identified month, preserving accurate existing content. If the file does not exist, create it using the monthly template and the rules above.
 - Preserve unrelated files and existing user content that remains accurate.
 - Check that the summary represents the whole target month, respects exclusions, uses consistent terminology, and does not repeat or double-count outcomes.
 - Review for stale blockers, unsupported statements, unnecessary repetition, and leftover placeholders.

@@ -9,7 +9,7 @@ Rewrite the attached weekly file in place, using its raw work notes to complete 
 Before editing:
 
 1. Identify the target week from the attached file's path and heading. If these conflict or do not identify the week clearly, ask before editing. Preserve a correct existing heading; otherwise determine the date range and use `# Week NN — Month DD to Month DD, YYYY`.
-2. Read `weekly/weekly-template.md`, the entire attached weekly file, and the closest relevant previous weekly document(s). If the user names or attaches reference weeks, use those as well.
+2. Read `templates/weekly-template.md`, the entire attached weekly file, and the closest relevant previous weekly document(s). If the user names or attaches reference weeks, use those as well.
 3. Treat explicit corrections and exclusions in the current request as authoritative. Treat the attached file's raw notes as the source for this week's work. Use previous weeks to clarify terminology and continuity, not to attribute earlier work to this week.
 
 ## Writing rules
@@ -27,7 +27,7 @@ Before editing:
 
 ## Update and verify
 
-- Edit the attached weekly file directly, preserving its correct date heading. If it is not present in the workspace, create the matching `weekly/YYYY-W##.md` file using the weekly template.
+- Edit the attached weekly file directly, preserving its correct date heading. If it is not present in the workspace, create the matching `years/YYYY/weekly/YYYY-W##.md` file using the weekly template.
 - Preserve unrelated files and existing user content that remains accurate.
 - Review the finished document for accuracy, consistent terminology, unnecessary repetition, and leftover placeholders.
 - Run any existing Markdown checks. Run `git diff --check` for tracked edits; for a newly created untracked file, check the file directly for trailing whitespace and malformed Markdown.

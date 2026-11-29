@@ -1,4 +1,4 @@
-# Week 50 — December 7 to December 11, 2026
+# Week XX — Month DD to Month DD, 2026
 
 ## 🎯 Top Accomplishments
 
@@ -43,7 +43,7 @@
 
 ## 🎓 Worth Remembering Forever
 
-- [ ] copy significant achievement or learning to brag-doc.md
+- [ ] copy significant achievement or learning to career/brag-doc.md
 
 ## 🎯 Next Week — Top 3 Priorities
 

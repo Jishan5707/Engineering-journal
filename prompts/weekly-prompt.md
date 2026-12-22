@@ -4,7 +4,7 @@ When using this prompt, reference this file and attach or tag the weekly Markdow
 
 ## Task
 
-Rewrite the attached weekly file in place, using its raw work notes to complete the week's documentation. Do not create a second weekly file when the attached target file is already in the repository.
+Rewrite the attached weekly file in place, using its raw work notes to create a clear, durable record of the week's work. Weekly entries are the source material for later monthly, quarterly, and yearly summaries, so preserve the context and evidence needed to understand each important workstream later. Do not create a second weekly file when the attached target file is already in the repository.
 
 Before editing:
 
@@ -14,14 +14,17 @@ Before editing:
 
 ## Writing rules
 
-- Preserve the meaning and factual details in the supplied notes. Correct spelling, grammar, capitalization, and phrasing; use concise, professional, action-oriented language.
+- **Prefer complete, self-contained documentation over minimum length.** Write concisely, but do not compress away useful context or evidence just to make the entry shorter. There is no fixed word or bullet limit; let the amount of supported work determine the detail.
+- For each meaningful workstream, include the relevant project or repository, what needed to be done, what the user did and its scope, and the result or current status. Include verification, impact, dependencies, and next steps when the notes provide them. A reader should be able to understand the work later without needing the original chat.
+- Preserve useful specifics such as story counts, endpoint or component scope, tools, environments, test/build outcomes, PR state, and cross-team dependencies. Keep separate workstreams distinct; do not reduce several tasks to a vague statement like “worked on automation.”
+- Preserve the meaning and factual details in the supplied notes. Correct spelling, grammar, capitalization, and phrasing; use clear, professional, action-oriented language.
 - Keep names and terms consistent with the source files (for example, **VIZER**). When a current-week note is ambiguous, check references before choosing a term. If current and reference sources conflict and the current request does not resolve it, ask rather than silently changing a fact.
-- Emphasize completed work, impact, and useful measurable outcomes. Keep enough detail to make the achievement understandable later, but remove filler, repetition, and routine activity that has no lasting value.
+- Emphasize completed work, meaningful progress, impact, and measurable outcomes. Remove filler and routine activity, but retain technical or process details that explain the work, its scope, or why it matters.
 - Do not invent PR numbers, counts, dates, technical results, praise, blockers, causes, or commitments. Include a direct quote only if the exact quote is provided.
 - Distinguish completed work from work in progress, work that is paused, and work handed off. Do not describe a plan or discussion as a completed result.
-- Avoid repeating the same accomplishment in multiple sections unless the additional section contributes a different, useful detail.
-- Use the weekly template as a guide, not a requirement to keep every heading. Include only sections supported by meaningful information. Remove unused placeholders and empty or generic sections.
-- Only include a metric when it is supported by the notes or can be calculated unambiguously. Keep feedback, blockers, and next-week priorities only when actual information supports them.
+- Use headings to add distinct information, not to repeat the same account. For example, an accomplishment may summarize the outcome while a work-in-progress section records its current PR status or dependency. Do not restate a full accomplishment in “Shipped,” “Problems Solved,” or “Numbers” unless that section adds useful evidence or a different perspective.
+- Use the weekly template as a guide, not a requirement to keep every heading. Include each section supported by meaningful information; remove unused placeholders and empty or generic sections.
+- Only include a metric when it is supported by the notes or can be calculated unambiguously. Preserve whether a number is approximate and make clear what it counts. Keep feedback, blockers, and next-week priorities only when actual information supports them.
 - Include a “Worth Remembering Forever” item only when there is a specific, durable and actionable lesson. Do not add a generic lesson just to fill the section.
 - If an ambiguity would materially change the record, ask a concise clarifying question before editing. Otherwise, use neutral wording that does not assume missing facts.
 

@@ -1,4 +1,4 @@
-# 2026 Q3 (July - September)
+# YYYY Q# (Month - Month)
 
 ## 🎯 Headline
 

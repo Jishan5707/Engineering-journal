@@ -22,8 +22,7 @@ Create or update the quarterly summary for the quarter identified in the request
 - Separate quarter-only results from cumulative measures such as PRs closed to date. Do not add cumulative values across months or treat a previous quarter's checkpoint as this quarter's result. Include the metric's value and “as of” date only when the source provides them.
 - Use the quarterly template as a guide, not a checklist. Keep sections only when supported by meaningful information; remove placeholder rows, empty sections, and claims that add no lasting value.
 - For “My Best Work,” select the strongest supported achievements. Explain the problem, contribution, scope decision, result, and proof only where the source provides useful facts for those fields.
-- Include “Where I Worked Beyond My Own Tasks,” feedback, or development areas only when the records support them. Do not manufacture feedback or weaknesses to complete the template.
-- Keep open items current and evidence-based. Do not carry forward resolved issues. If the latest source does not establish an item's status, identify when it was last reported as pending or omit it.
+- Include “Where I Worked Beyond My Own Tasks” or feedback only when the records support them. Do not manufacture feedback to complete the template.
 - Include next-quarter goals only when they are explicitly supported by open work or user direction. Do not invent plans to fill three slots.
 - Keep lessons durable, actionable, and specific to the quarter; use the previous quarter's “Worth Remembering” style where applicable, but do not copy lessons that are not relevant.
 
